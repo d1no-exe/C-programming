@@ -1,7 +1,15 @@
-#include <stdio.h>
-#include <stdlib.h>
-#include <math.h>
-#include <stdbool.h>
+/*
+ * Problem:    Napisati program koji sam sortira elemente u nizu
+ * Link:       
+ * Difficulty: Medium
+ * Pattern:    
+ * Time:       30(min)
+ * Space:      O(n)
+ * Notes:      Kada sam uradio zadatak nisam znao kako da korisnik odredi kolicinu elemenata niza, pa sam korisio Claude da mi napise taj dio koda.
+ *             
+ */
+
+
 
 int main()
 {
@@ -13,12 +21,12 @@ int main()
 	printf("Unesite broj elemenata za sortiranje: ");
 	scanf_s("%d", &brojElemenata);
 
-	int* niz = malloc(brojElemenata * sizeof * niz);
+	int* niz = malloc(brojElemenata * sizeof * niz); 						// --- Ovaj dio coda je napisao Claude
 	if (niz == NULL)
 		return 1;
 
 	for (int i = 0; i < brojElemenata; i++)
-		scanf_s("%d", &niz[i]);
+		scanf_s("%d", &niz[i]);												// ---
 
 	do
 	{
