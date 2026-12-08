@@ -1,0 +1,48 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+#include <stdbool.h>
+
+int main()
+{
+	int temp1, temp2,
+		brojac = 0, brojElemenata;
+
+	bool provjera = false;
+
+	printf("Unesite broj elemenata za sortiranje: ");
+	scanf_s("%d", &brojElemenata);
+
+	int* niz = malloc(brojElemenata * sizeof * niz);
+	if (niz == NULL)
+		return 1;
+
+	for (int i = 0; i < brojElemenata; i++)
+		scanf_s("%d", &niz[i]);
+
+	do
+	{
+		for (int i = 0; i < brojElemenata - 1; i++)
+		{
+			temp1 = niz[i];
+			temp2 = niz[i + 1];
+
+			if (temp1 > temp2)
+			{
+				niz[i] = temp2;
+				niz[i + 1] = temp1;
+			}
+			else brojac++;
+
+			if (brojac > brojElemenata - 1)
+				provjera = true;
+		}
+	} while (!provjera);
+
+	printf("\n");
+	for (int i = 0; i < brojElemenata; i++)
+		printf("%d ", niz[i]);
+
+	free(niz);
+	return 0;
+}
